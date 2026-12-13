@@ -3,13 +3,20 @@
 import React from "react";
 
 function renderInline(text: string): React.ReactNode[] {
-  const tokens = text.split(/(\*\*[^*]+\*\*|`[^`]+`)/g);
+  const tokens = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g);
   return tokens.map((tok, i) => {
     if (tok.startsWith("**") && tok.endsWith("**") && tok.length > 4) {
       return (
         <strong key={i} className="font-semibold text-slate-50">
           {tok.slice(2, -2)}
         </strong>
+      );
+    }
+    if (tok.startsWith("*") && tok.endsWith("*") && tok.length > 2) {
+      return (
+        <em key={i} className="italic text-slate-300">
+          {tok.slice(1, -1)}
+        </em>
       );
     }
     if (tok.startsWith("`") && tok.endsWith("`") && tok.length > 2) {
@@ -36,6 +43,12 @@ export function SimpleMarkdown({ content }: { content: string }) {
     const trimmed = line.trim();
 
     if (!trimmed) {
+      i++;
+      continue;
+    }
+
+    if (trimmed === "---") {
+      blocks.push(<hr key={`hr-${i}`} className="my-3 border-slate-800" />);
       i++;
       continue;
     }
@@ -147,6 +160,23 @@ export function SimpleMarkdown({ content }: { content: string }) {
             <li key={idx}>{renderInline(it)}</li>
           ))}
         </ul>
+      );
+      continue;
+    }
+
+    // Numbered list
+    if (/^\d+\.\s+/.test(trimmed)) {
+      const items: string[] = [];
+      while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
+        items.push(lines[i].trim().replace(/^\d+\.\s+/, ""));
+        i++;
+      }
+      blocks.push(
+        <ol key={`ol-${i}`} className="my-1.5 list-decimal space-y-1 pl-4 text-xs text-slate-200">
+          {items.map((it, idx) => (
+            <li key={idx}>{renderInline(it)}</li>
+          ))}
+        </ol>
       );
       continue;
     }
