@@ -14,3 +14,5 @@ frontend/.env.local
 # Raw large temporary downloads (processed snapshots are kept for reproducibility)
 data/raw/*.zip
 *.log
+*.mp4
+
