@@ -1,0 +1,86 @@
+{
+  "ppfas_flexi": {
+    "scheme_code": "122639",
+    "scheme_name": "Parag Parikh Flexi Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1477
+  },
+  "sbi_large": {
+    "scheme_code": "119598",
+    "scheme_name": "SBI Large Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1488
+  },
+  "axis_large": {
+    "scheme_code": "120465",
+    "scheme_name": "Axis Large Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1486
+  },
+  "icici_value": {
+    "scheme_code": "120323",
+    "scheme_name": "ICICI Prudential Value Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1477
+  },
+  "mirae_large_mid": {
+    "scheme_code": "118834",
+    "scheme_name": "Mirae Asset Large & Midcap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "hdfc_mid": {
+    "scheme_code": "118989",
+    "scheme_name": "HDFC Mid Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "kotak_mid": {
+    "scheme_code": "119775",
+    "scheme_name": "Kotak Mid Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "motilal_mid": {
+    "scheme_code": "127042",
+    "scheme_name": "Motilal Oswal Midcap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "nippon_small": {
+    "scheme_code": "118778",
+    "scheme_name": "Nippon India Small Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "quant_small": {
+    "scheme_code": "120828",
+    "scheme_name": "Quant Small Cap Fund",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "bench_nifty500": {
+    "scheme_code": "147625",
+    "scheme_name": "Nifty 500 TRI (Motilal Oswal Nifty 500 Index Direct)",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  },
+  "bench_nifty50": {
+    "scheme_code": "120716",
+    "scheme_name": "Nifty 50 TRI (UTI Nifty 50 Index Direct)",
+    "start_date": "2020-12-10",
+    "end_date": "2026-12-10",
+    "points": 1478
+  }
+}
